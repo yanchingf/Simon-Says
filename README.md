@@ -2,7 +2,7 @@
 
 Developed by Isha Jain, Noah Carver, and Sophie Fong.
 
-A motion-tracking version of the classic **Simon Says** game, developed for CE 346. Using wearable wrist sensors, the game tracks player movements and tests whether they follow commands correctly.
+A motion-tracking version of the classic Simon Says game, developed for CE 346. Using wearable wrist sensors, the game tracks player movements and tests whether they follow commands correctly.
 
 Players must only perform an action when instructed with "Simon Says." Performing the wrong action or moving when they shouldn't results in a loss!
 
