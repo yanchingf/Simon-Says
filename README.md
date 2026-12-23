@@ -6,6 +6,34 @@ A motion-tracking version of the classic Simon Says game, developed for CE 346. 
 
 Players must only perform an action when instructed with "Simon Says." Performing the wrong action or moving when they shouldn't results in more points being deducted for the player
 
+## Usage
+
+Clone the repository and initialize the required submodule:
+
+```bash
+git submodule add https://github.com/lab11/nrf52x-base
+git submodule update --init --recursive
+```
+
+### Build & Flash
+
+```bash
+make flash
+```
+Builds the code and flashes it onto the board over JTAG.
+
+### Serial Monitor
+
+```bash
+pyserial-miniterm /dev/ttyACM0 38400
+```
+
+To listen to serial output.
+
+- **macOS:** Use `/dev/tty.usbmodem<SOMETHING>` instead. Press `Tab` to autocomplete the device name, keeping `38400` at the end.
+- Older versions may use `miniterm` instead of `pyserial-miniterm`.
+- Other serial console applications work as well.
+
 ## Demo
 
 ![Project Demo](images/project-demo.jpg)
